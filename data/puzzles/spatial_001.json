@@ -1,0 +1,19 @@
+{
+  "puzzle_id": "spatial_001",
+  "title": "Aqueduct",
+  "type": "spatial",
+  "difficulty": 2,
+  "rows": 2,
+  "cols": 2,
+  "tiles": [
+    {"type": "corner", "solution_rotation": 0, "start_rotation": 90},
+    {"type": "straight", "solution_rotation": 90, "start_rotation": 0},
+    {"type": "straight", "solution_rotation": 0, "start_rotation": 270},
+    {"type": "corner", "solution_rotation": 180, "start_rotation": 0}
+  ],
+  "hints": [
+    "The corners belong on the left column.",
+    "Rotate each corner twice at most."
+  ],
+  "reward": {"energy": 20, "stone": 1}
+}

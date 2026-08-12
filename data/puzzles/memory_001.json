@@ -1,0 +1,12 @@
+{
+  "puzzle_id": "memory_001",
+  "title": "Jungle Drums",
+  "type": "memory",
+  "difficulty": 1,
+  "sequence": ["red", "blue", "red", "green"],
+  "hints": [
+    "The first beat is the colour of a sunset.",
+    "Two of the four beats share the same colour."
+  ],
+  "reward": {"sanity": 10}
+}

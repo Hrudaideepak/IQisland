@@ -1,0 +1,14 @@
+{
+  "puzzle_id": "tutorial_spatial",
+  "title": "Mend the Path",
+  "type": "spatial",
+  "difficulty": 1,
+  "rows": 1,
+  "cols": 2,
+  "tiles": [
+    {"type": "straight", "solution_rotation": 90, "start_rotation": 0},
+    {"type": "straight", "solution_rotation": 90, "start_rotation": 180}
+  ],
+  "hints": ["Both pieces must lie flat, side to side."],
+  "reward": {"energy": 10}
+}

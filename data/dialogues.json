@@ -1,0 +1,12 @@
+{
+  "intro": [
+    {"speaker": "Narrator", "text": "You wake on the shore of a strange island..."},
+    {"speaker": "Narrator", "text": "Something about this place sharpens the mind — and punishes the dull."}
+  ],
+  "game_over": [
+    {"speaker": "Narrator", "text": "The island claims another. Perhaps the next attempt will go better."}
+  ],
+  "first_puzzle_solved": [
+    {"speaker": "Narrator", "text": "The mechanism clicks open. Your mind feels sharper already."}
+  ]
+}

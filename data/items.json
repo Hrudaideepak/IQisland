@@ -1,0 +1,26 @@
+{
+  "wood": {
+    "name": "Wood",
+    "description": "Driftwood and branches. Used for building and fuel.",
+    "stack_size": 50,
+    "icon": "assets/images/ui/icon_wood.png"
+  },
+  "stone": {
+    "name": "Stone",
+    "description": "Rough stones for tools and shelter upgrades.",
+    "stack_size": 50,
+    "icon": "assets/images/ui/icon_stone.png"
+  },
+  "cloth": {
+    "name": "Cloth",
+    "description": "Salvaged fabric. Useful for bandages and repairs.",
+    "stack_size": 20,
+    "icon": "assets/images/ui/icon_cloth.png"
+  },
+  "berries": {
+    "name": "Berries",
+    "description": "Edible island berries. Restores a little hunger.",
+    "stack_size": 30,
+    "effects": {"hunger": 10}
+  }
+}

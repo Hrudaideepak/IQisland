@@ -1,0 +1,11 @@
+{
+  "outfits": [
+    {"id": "default", "name": "Castaway Rags", "price": 0},
+    {"id": "explorer", "name": "Explorer's Garb", "price": 100},
+    {"id": "shadow", "name": "Shadow Stalker", "price": 250}
+  ],
+  "shelter_skins": [
+    {"id": "default", "name": "Driftwood Hut", "price": 0},
+    {"id": "stone", "name": "Stone Lodge", "price": 150}
+  ]
+}

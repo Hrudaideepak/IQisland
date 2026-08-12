@@ -1,0 +1,13 @@
+{
+  "puzzle_id": "word_001",
+  "title": "Carved Driftwood",
+  "type": "word",
+  "difficulty": 1,
+  "scrambled": "HACEB",
+  "solutions": ["beach"],
+  "hints": [
+    "You woke up here.",
+    "Sand, surf and sun."
+  ],
+  "reward": {"hunger": 15}
+}

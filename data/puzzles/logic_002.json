@@ -1,0 +1,18 @@
+{
+  "puzzle_id": "logic_002",
+  "title": "River Crossing",
+  "type": "logic",
+  "difficulty": 3,
+  "grid_size": 4,
+  "solution": [
+    [0, 1, 0, 0],
+    [0, 1, 1, 0],
+    [0, 0, 1, 0],
+    [0, 1, 1, 1]
+  ],
+  "hints": [
+    "Trace a winding path from the top edge to the bottom row.",
+    "The path bends right on the second row."
+  ],
+  "reward": {"energy": 30, "stone": 2}
+}
