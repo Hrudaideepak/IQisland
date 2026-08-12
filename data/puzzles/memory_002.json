@@ -1,0 +1,12 @@
+{
+  "puzzle_id": "memory_002",
+  "title": "Tide Chant",
+  "type": "memory",
+  "difficulty": 2,
+  "sequence": ["wave", "shell", "wave", "stone", "shell", "wave"],
+  "hints": [
+    "It begins and ends with the ocean.",
+    "\"wave\" appears three times."
+  ],
+  "reward": {"sanity": 15, "cloth": 1}
+}

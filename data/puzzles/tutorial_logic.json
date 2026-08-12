@@ -1,0 +1,16 @@
+{
+  "puzzle_id": "tutorial_logic",
+  "title": "First Steps",
+  "type": "logic",
+  "difficulty": 1,
+  "grid_size": 2,
+  "solution": [
+    [1, 0],
+    [0, 1]
+  ],
+  "hints": [
+    "Only the diagonal cells are filled.",
+    "Row 1: filled, empty. Row 2: empty, filled."
+  ],
+  "reward": {"energy": 10}
+}

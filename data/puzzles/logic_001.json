@@ -1,0 +1,18 @@
+{
+  "puzzle_id": "logic_001",
+  "title": "Campfire Pattern",
+  "type": "logic",
+  "difficulty": 2,
+  "grid_size": 3,
+  "solution": [
+    [1, 1, 0],
+    [1, 1, 0],
+    [0, 0, 0]
+  ],
+  "hints": [
+    "The filled cells form a single square block.",
+    "The block sits in a corner of the grid.",
+    "It is the top-left corner, a 2x2 block."
+  ],
+  "reward": {"energy": 20, "wood": 3}
+}

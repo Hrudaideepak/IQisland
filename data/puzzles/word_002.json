@@ -1,0 +1,13 @@
+{
+  "puzzle_id": "word_002",
+  "title": "Weathered Inscription",
+  "type": "word",
+  "difficulty": 2,
+  "scrambled": "ESRLETH",
+  "solutions": ["shelter"],
+  "hints": [
+    "It keeps the storm off your head.",
+    "You can upgrade it with wood and stone."
+  ],
+  "reward": {"hunger": 20, "wood": 2}
+}

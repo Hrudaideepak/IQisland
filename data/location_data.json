@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "node_id": "beach_camp",
+      "name": "Beach Camp",
+      "node_type": "shelter",
+      "unlocked": true,
+      "metadata": {"description": "Where you washed ashore. Your shelter stands here."}
+    },
+    {
+      "node_id": "jungle_edge",
+      "name": "Jungle Edge",
+      "node_type": "resource",
+      "unlocked": true,
+      "puzzle_id": "memory_001",
+      "metadata": {"resources": ["wood", "berries"]}
+    },
+    {
+      "node_id": "deep_jungle",
+      "name": "Deep Jungle",
+      "node_type": "puzzle",
+      "unlocked": false,
+      "puzzle_id": "logic_001"
+    },
+    {
+      "node_id": "rocky_shore",
+      "name": "Rocky Shore",
+      "node_type": "puzzle",
+      "unlocked": false,
+      "puzzle_id": "word_001"
+    },
+    {
+      "node_id": "sea_cave",
+      "name": "Sea Cave",
+      "node_type": "puzzle",
+      "unlocked": false,
+      "puzzle_id": "spatial_001"
+    }
+  ],
+  "edges": [
+    ["beach_camp", "jungle_edge"],
+    ["beach_camp", "rocky_shore"],
+    ["jungle_edge", "deep_jungle"],
+    ["rocky_shore", "sea_cave"],
+    ["deep_jungle", "sea_cave"]
+  ]
+}

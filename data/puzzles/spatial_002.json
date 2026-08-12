@@ -1,0 +1,25 @@
+{
+  "puzzle_id": "spatial_002",
+  "title": "Cave Pipes",
+  "type": "spatial",
+  "difficulty": 3,
+  "rows": 3,
+  "cols": 3,
+  "tiles": [
+    {"type": "corner", "solution_rotation": 90, "start_rotation": 0},
+    {"type": "straight", "solution_rotation": 90, "start_rotation": 0},
+    {"type": "corner", "solution_rotation": 180, "start_rotation": 90},
+    {"type": "straight", "solution_rotation": 0, "start_rotation": 90},
+    {"type": "corner", "solution_rotation": 270, "start_rotation": 180},
+    {"type": "straight", "solution_rotation": 0, "start_rotation": 0},
+    {"type": "corner", "solution_rotation": 0, "start_rotation": 270},
+    {"type": "straight", "solution_rotation": 90, "start_rotation": 180},
+    {"type": "corner", "solution_rotation": 180, "start_rotation": 90}
+  ],
+  "hints": [
+    "Water enters at the top-left and exits at the bottom-right.",
+    "The middle tile is a corner."
+
+  ],
+  "reward": {"energy": 30, "stone": 3}
+}

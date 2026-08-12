@@ -14,3 +14,6 @@ venv/
 .venv/
 *.egg-info/
 .pytest_cache/
+
+# TypeScript build output
+firebase_backend/functions/lib/
